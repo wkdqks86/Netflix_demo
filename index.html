@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Now Playing — Netflix Style</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a href="#" class="logo" aria-label="홈">NETFLIX</a>
+        <nav class="nav" aria-label="주요 메뉴">
+          <a href="#" class="nav__link nav__link--active">홈</a>
+          <a href="#" class="nav__link">영화</a>
+          <a href="#" class="nav__link">신규 콘텐츠</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" hidden>
+        <div class="hero__backdrop" id="hero-backdrop"></div>
+        <div class="hero__gradient"></div>
+        <div class="hero__content">
+          <p class="hero__label">지금 상영 중</p>
+          <h1 class="hero__title" id="hero-title"></h1>
+          <p class="hero__overview" id="hero-overview"></p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2 class="row__title">현재 상영작</h2>
+        <div class="row__status" id="status" role="status">영화를 불러오는 중…</div>
+        <div class="row__track" id="movie-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>데이터 제공: The Movie Database (TMDB)</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
