@@ -1,5 +1,4 @@
-const API_KEY = "43d1a98d0493503cd8ada971977e8431";
-const API_URL = "https://api.themoviedb.org/3/movie/now_playing";
+const API_URL = "/api/now-playing";
 const IMAGE_BASE = "https://image.tmdb.org/t/p/w500";
 const BACKDROP_BASE = "https://image.tmdb.org/t/p/original";
 
@@ -106,7 +105,6 @@ async function loadNowPlaying() {
   setStatus("영화를 불러오는 중…");
 
   const params = new URLSearchParams({
-    api_key: API_KEY,
     language: "ko-KR",
     page: "1",
   });
@@ -138,7 +136,7 @@ async function loadNowPlaying() {
   } catch (err) {
     console.error(err);
     setStatus(
-      "영화를 불러오지 못했습니다. API 키와 네트워크 연결을 확인해 주세요.",
+      "영화를 불러오지 못했습니다. npm start로 서버를 실행했는지 확인해 주세요.",
       true
     );
   }
